@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="color-scheme" content="only light">
+    <meta name="theme-color" content="#F8F9FA">
+    <link rel="manifest" href="manifest.json">
+    <title>Dinheiro Invisível com Airbnb</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <div id="app" class="app-container">
+        <!-- Views will be rendered here -->
+        <main id="main-content" class="content-area"></main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="/" class="nav-item active" data-link>
+                <span class="material-symbols-rounded">home</span>
+                <span class="nav-label">Principal</span>
+            </a>
+            <a href="/continuar" class="nav-item" data-link>
+                <span class="material-symbols-rounded">play_circle</span>
+                <span class="nav-label">Continuar</span>
+            </a>
+            <a href="/conteudos" class="nav-item" data-link>
+                <span class="material-symbols-rounded">grid_view</span>
+                <span class="nav-label">Mais</span>
+            </a>
+            <a href="/configuracoes" class="nav-item" data-link>
+                <span class="material-symbols-rounded">settings</span>
+                <span class="nav-label">Config</span>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Video Modal Container -->
+    <div id="video-modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-modal"><span class="material-symbols-rounded">close</span></button>
+            <div class="video-wrapper">
+                <iframe id="video-frame" src="" title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+                <h3 id="video-title">Título da Aula</h3>
+                <p id="video-desc">Descrição da aula.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bundle.js"></script>
+</body>
+
+</html>
